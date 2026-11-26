@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zainab Bibi | AI Undergraduate</title>
+<meta name="description" content="Portfolio of Zainab Bibi, AI undergraduate at Barani Institute of Information Technology. Web development, machine learning, and data structures projects.">
+<style>
+  :root { --bg:#0d1117; --panel:#161b22; --border:#30363d; --text:#e6edf3; --muted:#8b949e; --accent:#3fb950; --accent2:#58a6ff; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { background:var(--bg); color:var(--text); font-family:Inter,system-ui,sans-serif; line-height:1.6; }
+  a { color:var(--accent2); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .wrap { max-width:1000px; margin:0 auto; padding:0 24px; }
+  section { padding:72px 0; border-top:1px solid var(--border); }
+  .label { font-family:"JetBrains Mono",monospace; color:var(--accent); font-size:14px; margin-bottom:8px; }
+  h2 { font-size:30px; margin-bottom:24px; }
+  nav { position:sticky; top:0; background:rgba(13,17,23,.92); backdrop-filter:blur(8px); border-bottom:1px solid var(--border); z-index:10; }
+  nav .wrap { display:flex; justify-content:space-between; align-items:center; height:56px; }
+  nav .logo { font-family:"JetBrains Mono",monospace; font-weight:700; color:var(--text); }
+  nav .logo span { color:var(--accent); }
+  nav .links a { color:var(--muted); margin-left:22px; font-size:14px; }
+  nav .links a:hover { color:var(--text); text-decoration:none; }
+  .hero { padding:96px 0 72px; }
+  .badge { display:inline-block; border:1px solid var(--border); border-radius:999px; padding:4px 12px; font-size:13px; color:var(--muted); margin-bottom:20px; }
+  .badge::before { content:""; display:inline-block; width:8px; height:8px; border-radius:50%; background:var(--accent); margin-right:8px; }
+  .hero h1 { font-size:52px; line-height:1.1; margin-bottom:16px; }
+  .hero p.sub { color:var(--muted); font-size:18px; max-width:680px; }
+  .btns { margin-top:28px; display:flex; gap:12px; flex-wrap:wrap; }
+  .btn { padding:10px 18px; border-radius:6px; border:1px solid var(--border); color:var(--text); font-size:14px; }
+  .btn.primary { background:var(--accent); color:#0d1117; border-color:var(--accent); font-weight:600; }
+  .btn:hover { text-decoration:none; opacity:.9; }
+  .about p { color:var(--muted); max-width:720px; margin-bottom:14px; }
+  .timeline { border-left:2px solid var(--border); padding-left:24px; }
+  .job { position:relative; margin-bottom:28px; }
+  .job::before { content:""; position:absolute; left:-31px; top:6px; width:12px; height:12px; border-radius:50%; background:var(--accent); }
+  .job h3 { font-size:18px; }
+  .job .meta { color:var(--muted); font-size:14px; margin-bottom:6px; }
+  .job ul { color:var(--muted); padding-left:18px; font-size:15px; }
+  .filters { display:flex; gap:8px; margin-bottom:20px; flex-wrap:wrap; }
+  .filter { background:none; border:1px solid var(--border); color:var(--muted); padding:6px 14px; border-radius:999px; cursor:pointer; font-size:14px; }
+  .filter.active { color:var(--text); border-color:var(--accent2); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:18px; }
+  .card { background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:20px; display:flex; flex-direction:column; }
+  .card:hover { border-color:var(--accent2); }
+  .card[hidden] { display:none; }
+  .card .cat { font-family:"JetBrains Mono",monospace; font-size:12px; color:var(--accent); text-transform:uppercase; }
+  .card h3 { margin:8px 0; font-size:18px; }
+  .card p { color:var(--muted); font-size:14px; flex:1; margin-bottom:14px; }
+  .tags { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px; }
+  .tags span { font-size:12px; background:#0d1117; border:1px solid var(--border); border-radius:4px; padding:2px 8px; color:var(--muted); }
+  .card .link { font-size:14px; font-weight:500; }
+  .skills { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+  .skill-box { background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:18px; }
+  .skill-box h3 { font-size:15px; margin-bottom:10px; }
+  .skill-box span { display:inline-block; font-size:13px; color:var(--muted); border:1px solid var(--border); border-radius:4px; padding:2px 8px; margin:0 6px 6px 0; }
+  .contact p { color:var(--muted); max-width:640px; margin-bottom:20px; }
+  .contact-links { display:flex; gap:12px; flex-wrap:wrap; }
+  footer { border-top:1px solid var(--border); padding:24px 0; color:var(--muted); font-size:13px; text-align:center; }
+  @media (max-width:720px) { .hero h1 { font-size:38px; } nav .links a { margin-left:14px; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <span class="logo">zainab<span>.</span>dev</span>
+    <div class="links">
+      <a href="#about">about</a>
+      <a href="#experience">experience</a>
+      <a href="#projects">projects</a>
+      <a href="#skills">skills</a>
+      <a href="#contact">contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge">open to internships &amp; opportunities</span>
+    <h1>Zainab Bibi</h1>
+    <p class="sub">Undergraduate studying Artificial Intelligence at Barani Institute of Information Technology, building web applications, machine learning models, and data structure projects.</p>
+    <div class="btns">
+      <a class="btn primary" href="#projects">view projects</a>
+      <a class="btn" href="https://github.com/codewithzainii" target="_blank" rel="noopener">github</a>
+      <a class="btn" href="#contact">contact me</a>
+    </div>
+  </div>
+</header>
+
+<section id="about" class="about">
+  <div class="wrap">
+    <p class="label">// about</p>
+    <h2>Who I am</h2>
+    <p>I'm a Bachelor's student in Artificial Intelligence at Barani Institute of Information Technology. I work on web development, machine learning, and data structures, and I build my projects as complete, working code that is published on GitHub.</p>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <p class="label">// experience</p>
+    <h2>Experience</h2>
+    <div class="timeline">
+      <div class="job">
+        <h3>Web Development Intern, Reddix Software House</h3>
+        <div class="meta">Rawalpindi · 2.5 months</div>
+        <ul>
+          <li>Built a clinic appointment booking website.</li>
+          <li>Built a hotel booking system.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <h3>BS Artificial Intelligence, Barani Institute of Information Technology</h3>
+        <div class="meta">Undergraduate</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <p class="label">// projects</p>
+    <h2>Things I've built</h2>
+    <div class="filters">
+      <button class="filter active" data-filter="all">all</button>
+      <button class="filter" data-filter="web">web</button>
+      <button class="filter" data-filter="ml">machine learning</button>
+      <button class="filter" data-filter="dsa">data structures</button>
+    </div>
+    <div class="grid">
+
+      <article class="card" data-cat="web">
+        <span class="cat">web · reddix internship</span>
+        <h3>Clinic Appointment Booking</h3>
+        <p>A website for booking clinic appointments, built during my internship at Reddix. Source code is on GitHub; deployment is coming soon.</p>
+        <div class="tags"><span>Web Development</span><span>Appointments</span></div>
+        <a class="link" href="https://github.com/codewithzainii/clinic-appointment-booking" target="_blank" rel="noopener">view on github →</a>
+      </article>
+
+      <article class="card" data-cat="web">
+        <span class="cat">web · reddix internship</span>
+        <h3>Hotel Booking System</h3>
+        <p>A hotel booking system built during my internship at Reddix. Source code is on GitHub; deployment is coming soon.</p>
+        <div class="tags"><span>Web Development</span><span>Booking</span></div>
+        <a class="link" href="https://github.com/codewithzainii/hotel-booking-system" target="_blank" rel="noopener">view on github →</a>
+      </article>
+
+      <article class="card" data-cat="ml">
+        <span class="cat">machine learning</span>
+        <h3>Customer Churn Prediction</h3>
+        <p>A machine learning project that predicts customer churn.</p>
+        <div class="tags"><span>Python</span><span>Machine Learning</span></div>
+        <a class="link" href="https://github.com/codewithzainii/customer-churn-prediction" target="_blank" rel="noopener">view on github →</a>
+      </article>
+
+      <article class="card" data-cat="ml">
+        <span class="cat">deep learning</span>
+        <h3>Weather Image Classifier</h3>
+        <p>Four-class weather classification (cloudy, rainy, sunny, sunrise) comparing a custom CNN with VGG16 transfer learning. Both models are trained on the same dataset and evaluated on the same test data.</p>
+        <div class="tags"><span>Python</span><span>CNN</span><span>VGG16</span><span>Transfer Learning</span></div>
+        <a class="link" href="https://github.com/codewithzainii/weather-image-classifier" target="_blank" rel="noopener">view on github →</a>
+      </article>
+
+      <article class="card" data-cat="dsa">
+        <span class="cat">data structures</span>
+        <h3>Movie Ticketing System</h3>
+        <p>A movie ticketing project built to practise data structures, using ArrayList and LinkedList.</p>
+        <div class="tags"><span>ArrayList</span><span>LinkedList</span></div>
+        <a class="link" href="https://github.com/codewithzainii/movie-ticketing-dsa" target="_blank" rel="noopener">view on github →</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <p class="label">// skills</p>
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill-box"><h3>Web Development</h3>
+        <span>Booking systems</span><span>Reddix internship</span></div>
+      <div class="skill-box"><h3>Machine Learning</h3>
+        <span>Churn prediction</span><span>CNN</span><span>VGG16 Transfer Learning</span></div>
+      <div class="skill-box"><h3>Data Structures</h3>
+        <span>ArrayList</span><span>LinkedList</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <p class="label">// contact</p>
+    <h2>Let's talk</h2>
+    <p>Open to internships and opportunities. Feel free to reach out about a project or role.</p>
+    <div class="contact-links">
+      <a class="btn primary" href="mailto:zainab.bibiofficial27@gmail.com">email</a>
+      <a class="btn" href="https://github.com/codewithzainii" target="_blank" rel="noopener">github</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Zainab Bibi · hosted on GitHub Pages</div>
+</footer>
+
+<script>
+  const buttons = document.querySelectorAll('.filter');
+  const cards = document.querySelectorAll('.card[data-cat]');
+  buttons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      buttons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      cards.forEach(c => c.hidden = f !== 'all' && c.dataset.cat !== f);
+    });
+  });
+</script>
+</body>
+</html>
